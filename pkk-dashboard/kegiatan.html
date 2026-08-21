@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daftar Kegiatan - PKK Kelurahan Selili</title>
+  <meta name="description"
+    content="Daftar lengkap kegiatan dan berita terbaru Pemberdayaan dan Kesejahteraan Keluarga (PKK) Kelurahan Selili.">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+
+  <!-- Phosphor Icons -->
+  <script src="https://unpkg.com/@phosphor-icons/web"></script>
+
+  <!-- Supabase CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="assets/css/style.css">
+
+  <style>
+    .page-header {
+      padding: 8rem 0 4rem;
+      background: linear-gradient(135deg, rgba(16, 185, 129, 0.1) 0%, rgba(4, 120, 87, 0.05) 100%);
+      text-align: center;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Header / Navbar -->
+  <header>
+    <div class="container">
+      <nav class="navbar">
+        <a href="index.html" class="logo-group">
+          <div>
+            <img src="assets/images/logo_pkk.png" alt="" style="width: 48px; height: 48px;">
+          </div>
+          <div class="logo-text">
+            PKK Selili
+            <span>Kelurahan Selili, Samarinda</span>
+          </div>
+        </a>
+
+        <ul class="nav-links">
+          <li><a href="index.html">Beranda</a></li>
+          <li><a href="profil.html">Profil</a></li>
+          <li><a href="program-kerja.html">Program Kerja</a></li>
+          <li><a href="kegiatan.html" class="active">Kegiatan</a></li>
+          <li><a href="#footer">Kontak</a></li>
+          <li><a href="login.html">Login</a></li>
+        </ul>
+
+        <button class="mobile-menu-btn" aria-label="Toggle menu">
+          <i class="ph ph-list"></i>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Page Header -->
+    <section class="page-header">
+      <div class="container">
+        <span class="hero-tag">Berita & Dokumentasi</span>
+        <h1 class="section-title center">Daftar Kegiatan</h1>
+        <p class="text-secondary mt-4"
+          style="max-width: 700px; margin-left: auto; margin-right: auto; font-size: 1.1rem;">
+          Arsip berita dan dokumentasi aktivitas yang telah dilaksanakan oleh PKK Kelurahan Selili.
+        </p>
+      </div>
+    </section>
+
+    <!-- Kegiatan List Section -->
+    <section class="kegiatan" style="padding-top: 4rem;">
+      <div class="container">
+
+        <!-- The grid will be populated by main.js from assets/data/kegiatan.json -->
+        <!-- Added "kegiatan-grid-all" class so main.js displays all items -->
+        <div class="kegiatan-grid kegiatan-grid-all">
+          <!-- Skeleton Loading -->
+          <div style="text-align: center; grid-column: 1 / -1; padding: 2rem;">
+            <i class="ph ph-spinner ph-spin" style="font-size: 2rem; color: var(--pkk-emerald);"></i>
+            <p class="mt-2">Memuat data kegiatan...</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer id="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div class="logo-group mb-4">
+            <div>
+              <img src="assets/images/logo_pkk.png" alt="" style="width: 48px; height: 48px;">
+            </div>
+            <div class="logo-text" style="color: white;">
+              PKK Selili
+            </div>
+          </div>
+          <p class="footer-text">
+            Pemberdayaan dan Kesejahteraan Keluarga (PKK) Kelurahan Selili, wujud nyata partisipasi masyarakat dalam
+            pembangunan.
+          </p>
+          <div class="social-links">
+            <a href="https://www.facebook.com/profile.php?id=100079710843293" aria-label="Facebook"><i
+                class="ph-fill ph-facebook-logo"></i></a>
+            <a href="https://www.instagram.com/tppkkkel.selili/?hl=en" aria-label="Instagram"><i
+                class="ph-fill ph-instagram-logo"></i></a>
+            <a href="#" aria-label="YouTube"><i class="ph-fill ph-youtube-logo"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Tautan Cepat</h4>
+          <ul class="footer-links">
+            <li><a href="profil.html"><i class="ph ph-caret-right"></i> Profil PKK</a></li>
+            <li><a href="profil.html"><i class="ph ph-caret-right"></i> Visi & Misi</a></li>
+            <li><a href="profil.html"><i class="ph ph-caret-right"></i> Struktur Organisasi</a></li>
+            <li><a href="program-kerja.html"><i class="ph ph-caret-right"></i> 10 Program Pokok</a></li>
+            <li><a href="kegiatan.html"><i class="ph ph-caret-right"></i> Berita & Kegiatan</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Kontak Kami</h4>
+          <ul class="footer-links contact-info">
+            <li>
+              <i class="ph-fill ph-map-pin"></i>
+              <span>Kantor Kelurahan Selili, Samarinda<br>Kalimantan Timur</span>
+            </li>
+            <li>
+              <i class="ph-fill ph-envelope"></i>
+              <a href="mailto:pkkselili@gmail.com">pkkselili@gmail.com</a>
+            </li>
+            <li>
+              <i class="ph-fill ph-whatsapp-logo"></i>
+              <a href="https://wa.me/6281522783962">+62815-2278-3962</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 PKK Kelurahan Selili. Dibuat oleh Mahasiswa KKN 52 UNMUL.</p>
+        <a href="portofolio.html" style="color: #6b7280; font-size: 0.9rem;">Dyah Ayu Nurshella Ramhan</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/supabase-config.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PKK Kelurahan Selili - Berdaya, Berkarya, Sejahtera</title>
+  <meta name="description"
+    content="Website resmi Pemberdayaan dan Kesejahteraan Keluarga (PKK) Kelurahan Selili. Informasi profil, program kerja, dan kegiatan terbaru.">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+
+  <!-- Phosphor Icons -->
+  <script src="https://unpkg.com/@phosphor-icons/web"></script>
+
+  <!-- Supabase CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+
+  <!-- Header / Navbar -->
+  <header>
+    <div class="container">
+      <nav class="navbar">
+        <a href="index.html" class="logo-group">
+          <!-- Placeholder logo using an icon for now -->
+          <div>
+            <img src="assets/images/logo_pkk.png" alt="" style="width: 48px; height: 48px;">
+          </div>
+          <div class="logo-text">
+            PKK Selili
+            <span>Kelurahan Selili, Samarinda</span>
+          </div>
+        </a>
+
+        <ul class="nav-links">
+          <li><a href="index.html" class="active">Beranda</a></li>
+          <li><a href="profil.html">Profil</a></li>
+          <li><a href="program-kerja.html">Program Kerja</a></li>
+          <li><a href="kegiatan.html">Kegiatan</a></li>
+          <li><a href="#footer">Kontak</a></li>
+          <li><a href="login.html">Login</a> </li>
+        </ul>
+
+        <button class="mobile-menu-btn" aria-label="Toggle menu">
+          <i class="ph ph-list"></i>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-slider">
+        <div class="slide active" style="background-image: url('assets/images/slider3.jpeg');"></div>
+        <div class="slide" style="background-image: url('assets/images/fotodokumentasi.jpeg');"></div>
+        <div class="slide" style="background-image: url('assets/images/hero_slider1.jpeg');"></div>
+      </div>
+      <div class="container">
+        <div class="hero-content">
+          <span class="hero-tag">Pemberdayaan dan Kesejahteraan Keluarga</span>
+          <h1 class="hero-title">
+            Bersama PKK Selili, Bergerak, Berdaya, dan Sejahtera</span>
+          </h1>
+          <p class="hero-desc">
+            Selamat datang di website resmi PKK Kelurahan Selili. Kami hadir untuk memberdayakan keluarga dalam
+            meningkatkan kesejahteraan lahir dan batin, menuju masyarakat yang mandiri, sejahtera, dan tangguh.
+          </p>
+          <div class="hero-buttons">
+            <a href="profil.html" class="btn btn-primary">Kenali Kami Lebih Dekat</a>
+            <a href="#footer" class="btn btn-outline">Hubungi Kami</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sambutan Section -->
+    <section class="sambutan">
+      <div class="container">
+        <div class="sambutan-wrapper">
+          <div class="sambutan-img-box">
+            <!-- Image placeholder -->
+            <img src="assets/images/ibuTPPKK.jpeg" alt="Ketua PKK Kelurahan Selili" loading="lazy">
+          </div>
+          <div class="sambutan-content">
+            <h2 class="section-title">Sepatah Kata</h2>
+            <i class="ph-fill ph-quotes quote-icon"></i>
+            <p class="sambutan-text">
+              "Pemberdayaan dan Kesejahteraan Keluarga (PKK) merupakan gerakan nasional yang tumbuh dari, oleh, dan
+              untuk masyarakat. Di Kelurahan Selili, kami berkomitmen untuk terus menjalankan 10 Program Pokok PKK
+              secara konsisten demi terciptanya keluarga yang tangguh, sehat, dan berakhlak mulia. Mari bersama-sama
+              kita majukan Kelurahan Selili."
+            </p>
+            <div class="sambutan-author">
+              <h4>Ny. Dina Andriana Deddy Irawan , SE</h4>
+              <p>Ketua TP PKK Kelurahan Selili</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Program Pokok / Pokja Section -->
+    <section class="program">
+      <div class="container">
+        <div class="program-header">
+          <span class="hero-tag" style="margin:0 auto 1rem; display:table;">Program Utama</span>
+          <h2 class="section-title center">4 Pokja & 10 Program Pokok</h2>
+          <p class="text-secondary mt-4">
+            Pengorganisasian tugas PKK Kelurahan Selili dibagi menjadi 4 Kelompok Kerja (Pokja) yang masing-masing
+            memiliki fokus program tersendiri.
+          </p>
+        </div>
+
+        <div class="program-grid">
+          <!-- Pokja I -->
+          <div class="pokja-card">
+            <div class="pokja-icon">
+              <i class="ph ph-hands-clapping"></i>
+            </div>
+            <h3 class="pokja-title">Pokja I</h3>
+            <p class="pokja-desc">Membidangi program Penghayatan dan Pengamalan Pancasila serta program Gotong Royong.
+            </p>
+            <a href="program-kerja.html#pokja-2" class="pokja-link">
+              Lihat Detail <i class="ph ph-caret-right"></i>
+            </a>
+          </div>
+
+          <!-- Pokja II -->
+          <div class="pokja-card">
+            <div class="pokja-icon">
+              <i class="ph ph-books"></i>
+            </div>
+            <h3 class="pokja-title">Pokja II</h3>
+            <p class="pokja-desc">Membidangi program Pendidikan dan Keterampilan, serta Pengembangan Kehidupan
+              Berkoperasi.</p>
+            <a href="program-kerja.html#pokja-3" class="pokja-link">
+              Lihat Detail <i class="ph ph-caret-right"></i>
+            </a>
+          </div>
+
+          <!-- Pokja III -->
+          <div class="pokja-card">
+            <div class="pokja-icon">
+              <i class="ph ph-house-line"></i>
+            </div>
+            <h3 class="pokja-title">Pokja III</h3>
+            <p class="pokja-desc">Membidangi program Pangan, Sandang, Perumahan, dan Tata Laksana Rumah Tangga.</p>
+            <a href="program-kerja.html#pokja-4" class="pokja-link">
+              Lihat Detail <i class="ph ph-caret-right"></i>
+            </a>
+          </div>
+
+          <!-- Pokja IV -->
+          <div class="pokja-card">
+            <div class="pokja-icon">
+              <i class="ph ph-heartbeat"></i>
+            </div>
+            <h3 class="pokja-title">Pokja IV</h3>
+            <p class="pokja-desc">Membidangi program Kesehatan, Kelestarian Lingkungan Hidup, dan Perencanaan Sehat.</p>
+            <a href="program-kerja.html#pokja-5" class="pokja-link">
+              Lihat Detail <i class="ph ph-caret-right"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Kegiatan Terbaru Section -->
+    <section class="kegiatan">
+      <div class="container">
+        <div class="kegiatan-header">
+          <div>
+            <h2 class="section-title">Kegiatan Terbaru</h2>
+            <p class="text-secondary mt-2">Berita dan dokumentasi aktivitas PKK Kelurahan Selili.</p>
+          </div>
+          <a href="kegiatan.html" class="btn btn-outline">Lihat Semua Kegiatan</a>
+        </div>
+
+        <!-- The grid will be populated by main.js from assets/data/kegiatan.json -->
+        <div class="kegiatan-grid">
+          <!-- Skeleton Loading (Optional, will be replaced by JS) -->
+          <div style="text-align: center; grid-column: 1 / -1; padding: 2rem;">
+            <i class="ph ph-spinner ph-spin" style="font-size: 2rem; color: var(--pkk-emerald);"></i>
+            <p class="mt-2">Memuat data kegiatan...</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Statistik Section -->
+    <section class="statistik">
+      <div class="container">
+        <div class="stat-grid">
+          <div class="stat-item">
+            <h3>4</h3>
+            <p>Kelompok Kerja</p>
+          </div>
+          <div class="stat-item">
+            <h3>10</h3>
+            <p>Program Pokok</p>
+          </div>
+          <div class="stat-item">
+            <h3>23+</h3>
+            <p>Kader Aktif</p>
+          </div>
+          <div class="stat-item">
+            <h3>24</h3>
+            <p>Kegiatan Tahunan</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer id="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div class="logo-group mb-4">
+            <div>
+              <img src="assets/images/logo_pkk.png" alt="" style="width: 48px; height: 48px;">
+            </div>
+            <div class="logo-text" style="color: white;">
+              PKK Selili
+            </div>
+          </div>
+          <p class="footer-text">
+            Pemberdayaan dan Kesejahteraan Keluarga (PKK) Kelurahan Selili, wujud nyata partisipasi masyarakat dalam
+            pembangunan.
+          </p>
+          <div class="social-links">
+            <a href="https://www.facebook.com/profile.php?id=100079710843293" aria-label="Facebook"><i
+                class="ph-fill ph-facebook-logo"></i></a>
+            <a href="https://www.instagram.com/tppkkkel.selili/?hl=en" aria-label="Instagram"><i
+                class="ph-fill ph-instagram-logo"></i></a>
+            <a href="#" aria-label="YouTube"><i class="ph-fill ph-youtube-logo"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Tautan Cepat</h4>
+          <ul class="footer-links">
+            <li><a href="index.html"><i class="ph ph-caret-right"></i> Profil PKK</a></li>
+            <li><a href="profil.html"><i class="ph ph-caret-right"></i> Visi & Misi</a></li>
+            <li><a href="profil.html"><i class="ph ph-caret-right"></i> Struktur Organisasi</a></li>
+            <li><a href="program-kerja.html"><i class="ph ph-caret-right"></i> 10 Program Pokok</a></li>
+            <li><a href="kegiatan.html"><i class="ph ph-caret-right"></i> Berita & Kegiatan</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Kontak Kami</h4>
+          <ul class="footer-links contact-info">
+            <li>
+              <i class="ph-fill ph-map-pin"></i>
+              <span>Jl. Sultan Alimuddin No. 001 RT. 034, 75114 Samarinda <br>Kalimantan Timur</span>
+            </li>
+            <li>
+              <i class="ph-fill ph-envelope"></i>
+              <a href="mailto:pkkselili@gmail.com">pkkselili@gmail.com</a>
+            </li>
+            <li>
+              <i class="ph-fill ph-whatsapp-logo"></i>
+              <a href="https://wa.me/6281522783962">+62815-2278-3962</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 PKK Kelurahan Selili. Dibuat oleh Mahasiswa KKN 52 UNMUL.</p>
+        <a href="portofolio.html"> Dyah Ayu Nurshella Ramhan</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="assets/js/supabase-config.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+
+</html>

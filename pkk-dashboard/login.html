@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login Admin - PKK Kelurahan Selili</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+
+  <!-- Phosphor Icons -->
+  <script src="https://unpkg.com/@phosphor-icons/web"></script>
+
+  <!-- Supabase CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="assets/css/style.css">
+
+  <style>
+    body {
+      background-color: var(--bg-secondary);
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    .login-container {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 2rem;
+    }
+
+    .login-card {
+      background: var(--bg-primary);
+      padding: 3rem;
+      border-radius: 20px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+      width: 100%;
+      max-width: 450px;
+    }
+
+    .login-header {
+      text-align: center;
+      margin-bottom: 2rem;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .login-header img {
+      width: 64px;
+      height: 64px;
+      margin-bottom: 1rem;
+      display: block;
+      margin: 0 auto;
+    }
+
+    .login-header h1 {
+      font-size: 1.5rem;
+      color: var(--text-primary);
+      margin-bottom: 0.5rem;
+    }
+
+    .login-header p {
+      color: var(--text-secondary);
+      font-size: 0.95rem;
+    }
+
+    .form-group {
+      margin-bottom: 1.5rem;
+    }
+
+    .form-group label {
+      display: block;
+      margin-bottom: 0.5rem;
+      font-weight: 500;
+      color: var(--text-primary);
+      font-size: 0.95rem;
+    }
+
+    .form-control {
+      width: 100%;
+      padding: 0.8rem 1rem;
+      border: 1px solid #e2e8f0;
+      border-radius: 10px;
+      font-family: inherit;
+      font-size: 1rem;
+      transition: all 0.3s ease;
+    }
+
+    .form-control:focus {
+      outline: none;
+      border-color: var(--pkk-emerald);
+      box-shadow: 0 0 0 3px rgba(46, 169, 137, 0.1);
+    }
+
+    .btn-login {
+      width: 100%;
+      padding: 1rem;
+      font-size: 1rem;
+      justify-content: center;
+      margin-top: 1rem;
+    }
+
+    .error-message {
+      color: #ef4444;
+      background-color: #fee2e2;
+      padding: 1rem;
+      border-radius: 10px;
+      font-size: 0.9rem;
+      margin-bottom: 1.5rem;
+      display: none;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .back-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      color: var(--text-secondary);
+      text-decoration: none;
+      margin-top: 1.5rem;
+      font-size: 0.95rem;
+      transition: color 0.3s ease;
+    }
+
+    .back-link:hover {
+      color: var(--pkk-emerald);
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="login-container">
+    <div class="login-card">
+      <div class="login-header">
+        <img src="assets/images/logo_pkk.png" alt="Logo PKK">
+        <h1>Admin Dashboard</h1>
+        <p>Login menggunakan Email dan No Register PKK (sebagai Password)</p>
+      </div>
+
+      <div id="errorMessage" class="error-message">
+        <i class="ph ph-warning-circle" style="font-size: 1.2rem;"></i>
+        <span id="errorText">Error message here</span>
+      </div>
+
+      <form id="loginForm">
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" class="form-control" placeholder="admin@pkk-selili.com" required>
+        </div>
+
+        <div class="form-group">
+          <label for="registerNo">No Register PKK (Password)</label>
+          <input type="password" id="registerNo" class="form-control" placeholder="Masukkan No Register" required>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-login" id="submitBtn">
+          Masuk <i class="ph ph-sign-in"></i>
+        </button>
+      </form>
+
+      <div style="text-align: center;">
+        <a href="index.html" class="back-link">
+          <i class="ph ph-arrow-left"></i> Kembali ke Beranda
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <script src="assets/js/supabase-config.js"></script>
+  <script src="assets/js/login.js"></script>
+</body>
+
+</html>

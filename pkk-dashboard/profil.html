@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profil - PKK Kelurahan Selili</title>
+  <meta name="description"
+    content="Profil, sejarah, visi-misi, struktur organisasi, dan wilayah kerja PKK Kelurahan Selili.">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+
+  <!-- Phosphor Icons -->
+  <script src="https://unpkg.com/@phosphor-icons/web"></script>
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="assets/css/style.css">
+
+  <style>
+    .page-header {
+      padding: 8rem 0 4rem;
+      background: linear-gradient(135deg, rgba(16, 185, 129, 0.1) 0%, rgba(4, 120, 87, 0.05) 100%);
+      text-align: center;
+    }
+
+    .profil-section {
+      padding: 4rem 0;
+    }
+
+    .profil-section:nth-child(even) {
+      background-color: var(--bg-secondary);
+    }
+
+    .profil-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 3rem;
+      align-items: center;
+    }
+
+    .profil-text p {
+      margin-bottom: 1rem;
+      color: var(--text-secondary);
+      font-size: 1.05rem;
+    }
+
+    .profil-text ul {
+      margin-bottom: 1rem;
+      padding-left: 1.5rem;
+      color: var(--text-secondary);
+    }
+
+    .profil-text li {
+      margin-bottom: 0.5rem;
+    }
+
+    .logo-filosofi-grid {
+      display: grid;
+      grid-template-columns: 1fr 2fr;
+      gap: 3rem;
+      align-items: center;
+    }
+
+    .logo-large {
+      width: 100%;
+      max-width: 300px;
+      margin: 0 auto;
+      display: block;
+    }
+
+    .filosofi-item {
+      margin-bottom: 1.5rem;
+    }
+
+    .filosofi-item h4 {
+      color: var(--pkk-emerald);
+      margin-bottom: 0.5rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .lokasi-card {
+      background: var(--bg-primary);
+      border-radius: 20px;
+      padding: 2rem;
+      box-shadow: var(--shadow-md);
+      text-align: center;
+    }
+
+    .lokasi-icon {
+      font-size: 3rem;
+      color: var(--pkk-emerald);
+      margin-bottom: 1rem;
+    }
+
+    @media (max-width: 768px) {
+
+      .profil-grid,
+      .logo-filosofi-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Header / Navbar -->
+  <header>
+    <div class="container">
+      <nav class="navbar">
+        <a href="index.html" class="logo-group">
+          <!-- Placeholder logo using an icon for now -->
+          <div>
+            <img src="assets/images/logo_pkk.png" alt="" style="width: 48px; height: 48px;">
+          </div>
+          <div class="logo-text">
+            PKK Selili
+            <span>Kelurahan Selili, Samarinda</span>
+          </div>
+        </a>
+
+        <ul class="nav-links">
+          <li><a href="index.html">Beranda</a></li>
+          <li><a href="profil.html" class="active">Profil</a></li>
+          <li><a href="program-kerja.html">Program Kerja</a></li>
+          <li><a href="kegiatan.html">Kegiatan</a></li>
+          <li><a href="#footer">Kontak</a></li>
+          <li><a href="login.html">Login</a></li>
+        </ul>
+
+        <button class="mobile-menu-btn" aria-label="Toggle menu">
+          <i class="ph ph-list"></i>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Page Header -->
+    <section class="page-header">
+      <div class="container">
+        <h1 class="section-title center">Profil PKK Kelurahan Selili</h1>
+        <p class="text-secondary mt-4"
+          style="max-width: 700px; margin-left: auto; margin-right: auto; font-size: 1.1rem;">
+          Memperkenalkan profil, visi-misi, dan struktur organisasi Pemberdayaan dan Kesejahteraan Keluarga (PKK) kepada
+          masyarakat untuk mewujudkan keluarga yang berdaya, sejahtera, dan mandiri.
+        </p>
+      </div>
+    </section>
+
+    <!-- Sejarah Singkat Section -->
+    <section class="profil-section">
+      <div class="container">
+        <div class="profil-grid">
+          <div class="profil-text">
+            <h2 class="section-title">Sejarah Singkat</h2>
+            <p>
+              Pembinaan Kesejahteraan Keluarga (PKK) sebagai gerakan pembangunan masyarakat bermula dari seminar Home
+              Economic di Bogor tahun 1957. Sebagai tindak lanjut dari seminar tersebut, pada tahun 1961 panitia
+              penyusunan tata susunan pelajaran pada Pendidikan Kesejahteraan Keluarga (PKK), Kementerian Pendidikan
+              bersama kementerian-kementerian lainnya menyusun 10 segi kehidupan keluarga. Gerakan PKK dimasyarakatkan
+              berawal dari kepedulian istri gubernur Jawa Tengah pada tahun 1967 (ibu Isriati Moenadi) setelah melihat
+              keadaan masyarakat yang menderita busung lapar.
+            </p>
+            <p>
+              Upaya untuk meningkatkan kesejahteraan keluarga melalui 10 segi pokok keluarga dengan membentuk Tim
+              Penggerak PKK di semua tingkatan, yang keanggotaan timnya secara relawan dan terdiri dari tokoh/pemuka
+              masyarakat, para isteri kepala dinas/jawatan dan isteri kepala daerah s.d tingkat desa dan kelurahan yang
+              kegiatannya didukung dengan anggaran pendapatan dan belanja daerah.
+            <p>
+              Pada tanggal 27 Desember 1972 mendagri mengeluarkan surat kawat no. Sus 3/6/12 kepada seluruh gubernur kdh
+              tk. I Jawa Tengah dengan tembusan gubernur kdh seluruh indonesia, agar mengubah nama pendidikan
+              kesejahteraan keluarga menjadi pembinaan kesejahteraan keluarga. Sejak itu gerakan PKKdilaksanakan di
+              seluruh Indonesia dengan nama Pembinaan Kesejahteraan Keluarga (PKK), dan tanggal 27 Desember ditetapkan
+              sebagai “hari kesatuan gerak PKK” yang diperingati pada setiap tahun.
+            </p>
+            <p>
+              Dalam era reformasi dan ditetapkannya TAP MPR no. IV/MPR/1999 tentang GBHN 1999-2004, serta pelaksanaan
+              otonomi daerah berdasarkan undang-undang no.22 tahun 1999 dan undang-undang no.25 tahun 1999, tp pkk pusat
+              taggap dengan mengadakan penyesuaian-penyesuaian yang disepakati dalam rakernaslub pkk tanggal 31 Oktober
+              s.d 2 November 2000 di bandung dan hasilnya merupakan dasar dalam perumusan keputusan menteri dalam negeri
+              dan otonomi daerah no. 53 tahun 2000, yang selanjutnya dijabarkan dalam pedoman umum gerakan Pemberdayaan
+              dan Kesejahteraan Keluarga (PKK) ini.
+            </p>
+            <p>
+              Hal yang mendasar antara lain adalah perubahan nama gerakan PKK dari gerakan Pembinaan Kesejahteraan
+              Keluarga menjadi gerakan Pemberdayaan dan Kesejahteraan Keluarga.
+            </p>
+          </div>
+          <div>
+            <img src="assets/images/logo-pkk-new.png" alt="Sejarah PKK Selili"
+              style="border-radius: 20px; box-shadow: var(--shadow-lg);">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Visi, Misi & Misi -->
+    <section class="profil-section" id="visi-misi">
+      <div class="container">
+        <div class="profil-grid" style="direction: rtl;">
+          <div class="profil-text" style="direction: ltr;">
+            <h2 class="section-title">Visi & Misi</h2>
+            <p>
+              <strong>Visi:</strong> Terwujudnya keluarga yang beriman dan bertaqwa kepada Tuhan Yang Maha Esa,
+              berakhlak mulia dan berbudi luhur, sehat sejahtera, maju dan mandiri, kesetaraan dan keadilan gender,
+              serta kesadaran hukum dan lingkungan.
+            </p>
+            <p>
+              Untuk mewujudkan visi tersebut, PKK Kelurahan Selili didukung oleh struktur organisasi yang kuat, mulai
+              dari Ketua, Wakil Ketua, Sekretaris, Bendahara, hingga empat Kelompok Kerja (Pokja) yang memiliki fokus
+              program (10 Program Pokok PKK) masing-masing.
+            </p>
+            <div class="mt-4">
+              <a href="#struktur-organisasi" class="btn btn-outline mb-2">Struktur Organisasi</a>
+            </div>
+          </div>
+          <div style="direction: ltr;">
+            <img src="assets/images/fotobersama.jpeg" alt="Visi dan Struktur PKK"
+              style="border-radius: 20px; box-shadow: var(--shadow-lg);">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Struktur Organisasi Section -->
+    <section class="profil-section" id="struktur-organisasi">
+      <div class="container">
+        <div class="text-center mb-8">
+          <h2 class="section-title center">Struktur Organisasi</h2>
+          <p class="text-secondary mt-4">Bagan struktur kepengurusan PKK Kelurahan Selili.</p>
+        </div>
+        <div class="text-center" style="display: flex; justify-content: center;">
+          <!-- Ganti src gambar di bawah ini dengan gambar struktur organisasi yang sebenarnya -->
+          <img src="assets/images/STRUKTUR TP PKK KELURAHAN SELILI-1.jpg" alt="Struktur Organisasi PKK"
+            style="border-radius: 20px; box-shadow: var(--shadow-lg); width: 100%; max-width: 1000px;">
+        </div>
+      </div>
+    </section>
+
+    <!-- Logo & Filosofi Section -->
+    <section class="profil-section">
+      <div class="container">
+        <div class="text-center mb-8">
+          <h2 class="section-title center">Logo & Filosofi Lambang</h2>
+          <p class="text-secondary mt-4">Makna di balik lambang Pemberdayaan dan Kesejahteraan Keluarga.</p>
+        </div>
+
+        <div class="logo-filosofi-grid">
+          <div>
+            <img src="assets/images/logo_pkk.png" alt="Logo PKK" class="logo-large">
+          </div>
+          <div class="profil-text">
+            <div class="filosofi-item">
+              <h4><i class="ph-fill ph-circle"></i>Segi Lima</h4>
+              <p>Bentuk segi lima melambangkan Pancasila, sebagai landasan dan dasar dalam melaksanakan seluruh kegiatan
+                Gerakan PKK.</p>
+            </div>
+            <div class="filosofi-item">
+              <h4><i class="ph-fill ph-circle"></i> Bintang</h4>
+              <p>Bintang melambangkan Ketuhanan Yang Maha Esa. Maknanya, setiap kegiatan PKK dilandasi keimanan dan
+                ketakwaan kepada Tuhan Yang Maha Esa.</p>
+            </div>
+            <div class="filosofi-item">
+              <h4><i class="ph-fill ph-circle"></i> Butir Kapas dan Padi </h4>
+              <p>Padi dan kapas menggambarkan kemakmuran dan kesejahteraan. Unsur ini juga berkaitan dengan cita-cita
+                PKK dalam mewujudkan keluarga yang sejahtera, tercukupi kebutuhan pangan dan sandang.</p>
+            </div>
+            <div class="filosofi-item">
+              <h4><i class="ph-fill ph-circle"></i> Mata Rantai</h4>
+              <p>Rantai menggambarkan persatuan dan kesatuan. Sepuluh mata rantai juga melambangkan 10 Program Pokok PKK
+                yang menjadi dasar pelaksanaan kegiatan PKK.</p>
+            </div>
+            <div class="filosofi-item">
+              <h4><i class="ph-fill ph-circle"></i>Lingkaran</h4>
+              <p>Lingkaran menggambarkan kesatuan dan kebulatan tekad dalam melaksanakan gerakan PKK secara
+                bersama-sama.</p>
+            </div>
+            <div class="filosofi-item">
+              <h4><i class="ph-fill ph-circle"></i>Bunga Kapas</h4>
+              <p>Bunga kapas melambangkan sandang, yaitu salah satu kebutuhan dasar keluarga.</p>
+            </div>
+            <div class="filosofi-item">
+              <h4><i class="ph-fill ph-circle"></i>padi</h4>
+              <p>Padi melambangkan pangan, yang merupakan kebutuhan dasar untuk mewujudkan keluarga yang sehat dan
+                sejahtera.</p>
+            </div>
+            <div class="filosofi-item">
+              <h4><i class="ph-fill ph-circle"></i>Makna keseleruhan</h4>
+              <p>Secara keseluruhan, logo PKK mencerminkan semangat untuk: “Mewujudkan keluarga yang beriman dan
+                bertakwa, sehat, sejahtera, mandiri, serta mampu meningkatkan kualitas kehidupan keluarga dan masyarakat
+                melalui semangat kebersamaan dan pemberdayaan.”</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Lokasi & Wilayah Kerja Section -->
+    <section class="profil-section">
+      <div class="container">
+        <div class="text-center mb-8">
+          <h2 class="section-title center">Lokasi & Wilayah Kerja</h2>
+          <p class="text-secondary mt-4">Area cakupan pelayanan dan pemberdayaan PKK Kelurahan Selili.</p>
+        </div>
+
+        <div
+          style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem; margin-bottom: 3rem;">
+          <div class="lokasi-card">
+            <i class="ph-fill ph-map-pin lokasi-icon"></i>
+            <h3>Kelurahan</h3>
+            <p class="text-secondary mt-2">Selili</p>
+          </div>
+          <div class="lokasi-card">
+            <i class="ph-fill ph-buildings lokasi-icon"></i>
+            <h3>Kecamatan</h3>
+            <p class="text-secondary mt-2">Samarinda Ilir</p>
+          </div>
+          <div class="lokasi-card">
+            <i class="ph-fill ph-city lokasi-icon"></i>
+            <h3>Kota</h3>
+            <p class="text-secondary mt-2">Samarinda</p>
+          </div>
+          <div class="lokasi-card">
+            <i class="ph-fill ph-map-trifold lokasi-icon"></i>
+            <h3>Provinsi</h3>
+            <p class="text-secondary mt-2">Kalimantan Timur</p>
+          </div>
+        </div>
+
+        <!-- Google Maps Embed -->
+        <div style="border-radius: 20px; overflow: hidden; box-shadow: var(--shadow-lg); height: 400px;">
+          <!-- Using Samarinda Selili general coordinate for embed -->
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3989.6542227943787!2d117.16042937496474!3d-0.5196531994752579!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2df67f8dc4f61b81%3A0xa4682ac9fcc46725!2sKelurahan%20Selili!5e0!3m2!1sen!2sid!4v1787125759589!5m2!1sen!2sid"
+            width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer id="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div class="logo-group mb-4">
+            <div>
+              <img src="assets/images/logo_pkk.png" alt="" style="width: 48px; height: 48px;">
+            </div>
+            <div class="logo-text" style="color: white;">
+              PKK Selili
+            </div>
+          </div>
+          <p class="footer-text">
+            Pemberdayaan dan Kesejahteraan Keluarga (PKK) Kelurahan Selili, wujud nyata partisipasi masyarakat dalam
+            pembangunan.
+          </p>
+          <div class="social-links">
+            <a href="https://www.facebook.com/profile.php?id=100079710843293" aria-label="Facebook"><i
+                class="ph-fill ph-facebook-logo"></i></a>
+            <a href="https://www.instagram.com/tppkkkel.selili/?hl=en" aria-label="Instagram"><i
+                class="ph-fill ph-instagram-logo"></i></a>
+            <a href="#" aria-label="YouTube"><i class="ph-fill ph-youtube-logo"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Tautan Cepat</h4>
+          <ul class="footer-links">
+            <li><a href="index.html"><i class="ph ph-caret-right"></i> Profil PKK</a></li>
+            <li><a href="prodil.html"><i class="ph ph-caret-right"></i> Visi & Misi</a></li>
+            <li><a href="profil.html"><i class="ph ph-caret-right"></i> Struktur Organisasi</a></li>
+            <li><a href="program-kerja.html"><i class="ph ph-caret-right"></i> 10 Program Pokok</a></li>
+            <li><a href="kegiatan.html"><i class="ph ph-caret-right"></i> Berita & Kegiatan</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Kontak Kami</h4>
+          <ul class="footer-links contact-info">
+            <li>
+              <i class="ph-fill ph-map-pin"></i>
+              <span>Jl. Sultan Alimuddin No. 001 RT. 034, 75114 Samarinda <br>Kalimantan Timur</span>
+            </li>
+            <li>
+              <i class="ph-fill ph-envelope"></i>
+              <a href="mailto:pkkselili@gmail.com">pkkselili@gmail.com</a>
+            </li>
+            <li>
+              <i class="ph-fill ph-whatsapp-logo"></i>
+              <a href="https://wa.me/6281522783962">+62815-2278-3962</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 PKK Kelurahan Selili. Dibuat oleh Mahasiswa KKN 52 UNMUL.</p>
+        <a href="portofolio.html"> Dyah Ayu Nurshella Ramhan</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+
+</html>

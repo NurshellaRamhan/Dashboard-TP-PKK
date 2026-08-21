@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "title": "Pelatihan Keterampilan Daur Ulang",
+    "date": "2026-08-01",
+    "summary": "Pokja II mengadakan pelatihan daur ulang sampah plastik menjadi kerajinan tangan bernilai ekonomis bagi ibu-ibu PKK.",
+    "image": "assets/images/daur-ulang.jpeg",
+    "link": "kegiatan-detail.html?id=1"
+  },
+  {
+    "id": 2,
+    "title": "Penyuluhan Kesehatan Ibu dan Anak",
+    "date": "2026-07-25",
+    "summary": "Bekerja sama dengan Puskesmas setempat, Pokja IV memberikan penyuluhan tentang pentingnya gizi seimbang untuk balita stunting.",
+    "image": "assets/images/posyandu.jpg",
+    "link": "kegiatan-detail.html?id=2"
+  },
+  {
+    "id": 3,
+    "title": "Jumat Bersih dan Gotong Royong",
+    "date": "2026-07-20",
+    "summary": "Kegiatan rutin Pokja I bersama warga Kelurahan Selili membersihkan lingkungan sekitar balai desa dan saluran air.",
+    "image": "assets/images/gotong-royong.jpg",
+    "link": "kegiatan-detail.html?id=3"
+  }
+]

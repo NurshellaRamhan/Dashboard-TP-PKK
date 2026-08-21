@@ -1,0 +1,636 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Program Kerja - PKK Kelurahan Selili</title>
+  <meta name="description"
+    content="10 Program Pokok Pemberdayaan dan Kesejahteraan Keluarga (PKK) Kelurahan Selili beserta Kelompok Kerjanya (Pokja I-IV).">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+
+  <!-- Phosphor Icons -->
+  <script src="https://unpkg.com/@phosphor-icons/web"></script>
+
+  <!-- Supabase CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="assets/css/style.css">
+
+  <style>
+    .page-header {
+      padding: 8rem 0 4rem;
+      background: linear-gradient(135deg, rgba(16, 185, 129, 0.1) 0%, rgba(4, 120, 87, 0.05) 100%);
+      text-align: center;
+    }
+
+    .pokja-detail-section {
+      padding: 5rem 0;
+    }
+
+    .pokja-detail-section:nth-child(even) {
+      background-color: var(--bg-secondary);
+    }
+
+    .pokja-detail-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 2rem;
+    }
+
+    @media (min-width: 768px) {
+      .pokja-detail-grid {
+        grid-template-columns: 80px 1fr;
+      }
+    }
+
+    .pokja-big-icon {
+      font-size: 4rem;
+      color: var(--pkk-emerald);
+      background-color: rgba(16, 185, 129, 0.1);
+      width: 80px;
+      height: 80px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 20px;
+    }
+
+    .program-list {
+      list-style: none;
+      margin-top: 1.5rem;
+    }
+
+    .program-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 1rem;
+      margin-bottom: 1rem;
+      font-size: 1.05rem;
+      color: var(--text-secondary);
+    }
+
+    .program-list i {
+      color: var(--pkk-emerald);
+      font-size: 1.2rem;
+      margin-top: 3px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Header / Navbar -->
+  <header>
+    <div class="container">
+      <nav class="navbar">
+        <a href="index.html" class="logo-group">
+          <div>
+            <img src="assets/images/logo_pkk.png" alt="" style="width: 48px; height: 48px;">
+          </div>
+          <div class="logo-text">
+            PKK Selili
+            <span>Kelurahan Selili, Samarinda</span>
+          </div>
+        </a>
+
+        <ul class="nav-links">
+          <li><a href="index.html">Beranda</a></li>
+          <li><a href="profil.html">Profil</a></li>
+          <li><a href="program-kerja.html" class="active">Program Kerja</a></li>
+          <li><a href="kegiatan.html">Kegiatan</a></li>
+          <li><a href="#footer">Kontak</a></li>
+          <li><a href="login.html">Login</a></li>
+        </ul>
+
+        <button class="mobile-menu-btn" aria-label="Toggle menu">
+          <i class="ph ph-list"></i>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Page Header -->
+    <section class="page-header">
+      <div class="container">
+        <span class="hero-tag">Tugas & Fungsi</span>
+        <h1 class="section-title center">10 Program Pokok PKK</h1>
+        <p class="text-secondary mt-4"
+          style="max-width: 700px; margin-left: auto; margin-right: auto; font-size: 1.1rem;">
+          Gerakan PKK dikoordinasikan menjadi 4 Kelompok Kerja (Pokja) untuk menjalankan 10 Program Pokok PKK demi
+          tercapainya pemberdayaan dan kesejahteraan keluarga di Kelurahan Selili.
+        </p>
+      </div>
+    </section>
+
+    <!-- Pokja I Detail -->
+    <section id="pokja-1" class="pokja-detail-section">
+      <div class="container">
+        <div class="pokja-detail-grid">
+          <div class="pokja-big-icon">
+            <i class="ph ph-envelope"></i>
+          </div>
+          <div>
+            <h2 class="section-title" style="margin-bottom: 0.5rem;">Kesekretariatan</h2>
+            <p class="text-secondary" style="font-size: 1.1rem;"><strong>Tujuan</strong>: Meningkatkan tertib
+              administrasi, koordinasi, dan pelayanan organisasi</p>
+            <ul class="program-list">
+              <li>
+                <i class="ph-fill ph-check-circle"></i>
+                <div>
+                  <strong>Pembinaan penghayatan dan pengamalan Pancasila dalam keluarga</p>
+                </div>
+              </li>
+              <li>
+                <i class="ph-fill ph-check-circle"></i>
+                <div>
+                  <p><strong>Menyusun program kerja tahunan dan rencana kegiatan TP PKK</strong></p>
+                </div>
+              </li>
+              <li>
+                <i class="ph-fill ph-check-circle"></i>
+                <div>
+                  <p><strong>Melaksanakan administrasi surat-menyurat dan pengarsipan dokumen</strong></p>
+                </div>
+              </li>
+              <li>
+                <i class="ph-fill ph-check-circle"></i>
+                <div>
+                  <p><strong>Mengelola buku administrasi PKK sesuai ketentuan</strong></p>
+                </div>
+              </li>
+              <li>
+                <i class="ph-fill ph-check-circle"></i>
+                <div>
+                  <p><strong>Menyusun laporan kegiatan bulanan, triwulan, dan tahunan</strong></p>
+                </div>
+              </li>
+              <li>
+                <i class="ph-fill ph-check-circle"></i>
+                <div>
+                  <p><strong>Mengelola data kader dan data kegiatan PKK</strong></p>
+                </div>
+              </li>
+              <li>
+                <i class="ph-fill ph-check-circle"></i>
+                <div>
+                  <p><strong>Melaksanakan koordinasi dengan Kelurahan, TP PKK Kecamatan, dan mitra kerja</strong></p>
+                </div>
+              </li>
+              <li>
+                <i class="ph-fill ph-check-circle"></i>
+                <div>
+                  <p><strong>Mengelola dokumentasi kegiatan dalam bentuk foto, video, dan media sosial</strong></p>
+                </div>
+              </li>
+              <li>
+                <i class="ph-fill ph-check-circle"></i>
+                <div>
+                  <p><strong>Menyiapkan bahan pemaparan untuk lomba dan evaluasi program PKK</strong></p>
+                </div>
+              </li>
+              <li>
+                <i class="ph-fill ph-check-circle"></i>
+                <div>
+                  <p><strong>Meningkatkan kapasitas kader melalui pelatihan administrasi dan teknologi
+                      informasi</strong></p>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pokja II Detail -->
+    <section id="pokja-2" class="pokja-detail-section">
+      <div class="container">
+        <div class="pokja-detail-grid">
+          <div class="pokja-big-icon">
+            <i class="ph ph-books"></i>
+          </div>
+          <div>
+            <h2 class="section-title" style="margin-bottom: 0.5rem;">Pokja I</h2>
+            <p class="text-secondary" style="font-size: 1.1rem;">Bidang Penghayatan dan Pengamalan Pancasila serta
+              Gotong Royong</p>
+            <p class="text-secondary" style="font-size: 1.1rem;"><strong>Tujuan</strong>:Membentuk keluarga yang
+              berkarakter, harmonis, dan memiliki semangat kebersamaan</p>
+
+            <ul class="program-list">
+              <li>
+                <i class="ph-fill ph-check-circle"></i>
+                <div>
+                  <strong>Pembinaan penghayatan dan pengamalan Pancasila dalam keluarga</strong>
+                </div>
+              </li>
+              <li>
+                <i class="ph-fill ph-check-circle"></i>
+                <div>
+                  <strong>Pembinaan keluarga sakinah, harmonis, dan bahagia</strong>
+                </div>
+              </li>
+              <li>
+                <i class="ph-fill ph-check-circle"></i>
+                <div>
+                  <strong>Pelaksanaan kegiatan gotong royong dan kerja bakti lingkungan</strong>
+                </div>
+              </li>
+              <li>
+                <i class="ph-fill ph-check-circle"></i>
+                <div>
+                  <strong>Penyuluhan pola asuh anak dan remaja</strong>
+                </div>
+              </li>
+              <li>
+                <i class="ph-fill ph-check-circle"></i>
+                <div>
+                  <strong>Pembinaan karakter dan pendidikan budi pekerti</strong>
+                </div>
+              </li>
+              <li>
+                <i class="ph-fill ph-check-circle"></i>
+                <div>
+                  <strong>Pembinaan kelompok dasawisma</strong>
+                </div>
+              </li>
+              <li>
+                <i class="ph-fill ph-check-circle"></i>
+                <div>
+                  <strong>Penyuluhan pencegahan kekerasan dalam rumah tangga</strong>
+                </div>
+              </li>
+              <li>
+                <i class="ph-fill ph-check-circle"></i>
+                <div>
+                  <strong>Pembinaan kesehatan mental dan hubungan sosial di era digital</strong>
+                </div>
+              </li>
+              <li>
+                <i class="ph-fill ph-check-circle"></i>
+                <div>
+                  <strong>Peringatan hari-hari besar nasional dan keagamaan</strong>
+                </div>
+              </li>
+              <li>
+                <i class="ph-fill ph-check-circle"></i>
+                <div>
+                  <strong>Penguatan partisipasi masyarakat dalam kegiatan sosial kemasyarakatan</strong>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pokja III Detail -->
+    <section id="pokja-3" class="pokja-detail-section">
+      <div class="container">
+        <div class="pokja-detail-grid">
+          <div class="pokja-big-icon">
+            <i class="ph ph-house-line"></i>
+          </div>
+          <div>
+            <h2 class="section-title" style="margin-bottom: 0.5rem;">Pokja II</h2>
+            <p class="text-secondary" style="font-size: 1.1rem;">Bidang Pendidikan dan Keterampilan serta Pengembangan
+              Kehidupan Berkoperasi</p>
+            <p class="text-secondary" style="font-size: 1.1rem;"><strong>Tujuan</strong>:Meningkatkan pengetahuan,
+              keterampilan, dan kemandirian ekonomi keluarga</p>
+
+            <ul class="program-list">
+              <li>
+                <i class="ph-fill ph-check-circle"></i>
+                <div>
+                  <strong>Pembinaan pendidikan keluarga dan literasi</strong>
+                </div>
+              </li>
+              <li>
+                <i class="ph-fill ph-check-circle"></i>
+                <div>
+                  <strong>Pengembangan Taman Bacaan Masyarakat (TBM)</strong>
+                </div>
+              </li>
+              <li>
+                <i class="ph-fill ph-check-circle"></i>
+                <div>
+                  <strong>Pelatihan keterampilan bagi kader dan masyarakat</strong>
+                </div>
+              </li>
+              <li>
+                <i class="ph-fill ph-check-circle"></i>
+                <div>
+                  <strong>Pelatihan pengolahan makanan dan produk rumah tangga</strong>
+                </div>
+              </li>
+              <li>
+                <i class="ph-fill ph-check-circle"></i>
+                <div>
+                  <strong>Pembinaan usaha mikro dan ekonomi kreatif</strong>
+                </div>
+              </li>
+              <li>
+                <i class="ph-fill ph-check-circle"></i>
+                <div>
+                  <strong>Pelatihan keterampilan bagi kader dan masyarakat</strong>
+                </div>
+              </li>
+              <li>
+                <i class="ph-fill ph-check-circle"></i>
+                <div>
+                  <strong>Penyuluhan pengelolaan keuangan keluarga</strong>
+                </div>
+              </li>
+              <li>
+                <i class="ph-fill ph-check-circle"></i>
+                <div>
+                  <strong>Pengembangan UP2K PKK</strong>
+                </div>
+              </li>
+              <li>
+                <i class="ph-fill ph-check-circle"></i>
+                <div>
+                  <strong>Pembinaan kelompok usaha bersama</strong>
+                </div>
+              </li>
+              <li>
+                <i class="ph-fill ph-check-circle"></i>
+                <div>
+                  <strong>Pelatihan pemasaran digital dan penggunaan media sosial</strong>
+                </div>
+              </li>
+              <li>
+                <i class="ph-fill ph-check-circle"></i>
+                <div>
+                  <strong>Pendataan dan pembinaan pelaku UMKM di wilayah Kelurahan Selili</strong>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pokja IV Detail -->
+    <section id="pokja-4" class="pokja-detail-section">
+      <div class="container">
+        <div class="pokja-detail-grid">
+          <div class="pokja-big-icon">
+            <i class="ph ph-hands-clapping"></i>
+          </div>
+          <div>
+            <h2 class="section-title" style="margin-bottom: 0.5rem;">Pokja III</h2>
+            <p class="text-secondary" style="font-size: 1.1rem;">Bidang Pangan, Sandang, Perumahan dan Tata Laksana
+              Rumah Tangga</p>
+            <p class="text-secondary" style="font-size: 1.1rem;"><strong>Tujuan</strong>: Meningkatkan ketahanan pangan
+              keluarga dan lingkungan rumah yang sehat</p>
+
+            <ul class="program-list">
+              <li>
+                <i class="ph-fill ph-check-circle"></i>
+                <div>
+                  <strong>Pemanfaatan pekarangan melalui program Hatinya PKK.</strong>
+                </div>
+              </li>
+              <li>
+                <i class="ph-fill ph-check-circle"></i>
+                <div>
+                  <strong>Budidaya tanaman pangan, sayur, dan tanaman obat keluarga (TOGA)</strong>
+                </div>
+              </li>
+              <li>
+                <i class="ph-fill ph-check-circle"></i>
+                <div>
+                  <strong>Penyuluhan gizi seimbang dan keamanan pangan</strong>
+                </div>
+              </li>
+              <li>
+                <i class="ph-fill ph-check-circle"></i>
+                <div>
+                  <strong>Pelatihan pengolahan pangan lokal</strong>
+                </div>
+              </li>
+              <li>
+                <i class="ph-fill ph-check-circle"></i>
+                <div>
+                  <strong>Pembinaan rumah sehat dan bersih</strong>
+                </div>
+              </li>
+              <li>
+                <i class="ph-fill ph-check-circle"></i>
+                <div>
+                  <strong>Pengelolaan sampah rumah tangga</strong>
+                </div>
+              </li>
+              <li>
+                <i class="ph-fill ph-check-circle"></i>
+                <div>
+                  <strong>Gerakan penghijauan dan penanaman pohon</strong>
+                </div>
+              </li>
+              <li>
+                <i class="ph-fill ph-check-circle"></i>
+                <div>
+                  <strong>Pembinaan tata laksana rumah tangga yang efektif</strong>
+                </div>
+              </li>
+              <li>
+                <i class="ph-fill ph-check-circle"></i>
+                <div>
+                  <strong>Pemanfaatan barang bekas menjadi produk bernilai guna</strong>
+                </div>
+              </li>
+              <li>
+                <i class="ph-fill ph-check-circle"></i>
+                <div>
+                  <strong>Kampanye pengurangan penggunaan plastik</strong>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pokja IV Detail -->
+    <section id="pokja-5" class="pokja-detail-section">
+      <div class="container">
+        <div class="pokja-detail-grid">
+          <div class="pokja-big-icon">
+            <i class="ph ph-heartbeat"></i>
+          </div>
+          <div>
+            <h2 class="section-title" style="margin-bottom: 0.5rem;">Pokja IV</h2>
+            <p class="text-secondary" style="font-size: 1.1rem;">Bidang Kesehatan, Kelestarian Lingkungan Hidup, dan
+              Perencanaan Sehat</p>
+            <p class="text-secondary" style="font-size: 1.1rem;"><strong>Tujuan</strong>: Mewujudkan keluarga sehat,
+              peduli lingkungan, dan berkualitas</p>
+
+            <ul class="program-list">
+              <li>
+                <i class="ph-fill ph-check-circle"></i>
+                <div>
+                  <strong>Pembinaan dan pengelolaan Posyandu ILP</strong>
+                </div>
+              </li>
+              <li>
+                <i class="ph-fill ph-check-circle"></i>
+                <div>
+                  <strong>Pencegahan dan percepatan penurunan stunting</strong>
+                </div>
+              </li>
+              <li>
+                <i class="ph-fill ph-check-circle"></i>
+                <div>
+                  <strong>Pemberian Makanan Tambahan (PMT) berbahan lokal</strong>
+                </div>
+              </li>
+              <li>
+                <i class="ph-fill ph-check-circle"></i>
+                <div>
+                  <strong>Penyuluhan kesehatan ibu dan anak</strong>
+                </div>
+              </li>
+              <li>
+                <i class="ph-fill ph-check-circle"></i>
+                <div>
+                  <strong>Kampanye Perilaku Hidup Bersih dan Sehat (PHBS)</strong>
+                </div>
+              </li>
+              <li>
+                <i class="ph-fill ph-check-circle"></i>
+                <div>
+                  <strong>Pembinaan kader kesehatan dan kader Posyandu</strong>
+                </div>
+              </li>
+              <li>
+                <i class="ph-fill ph-check-circle"></i>
+                <div>
+                  <strong>Kegiatan imunisasi dan pemantauan tumbuh kembang balita</strong>
+                </div>
+              </li>
+              <li>
+                <i class="ph-fill ph-check-circle"></i>
+                <div>
+                  <strong>Penyuluhan pencegahan penyakit menular dan tidak menular</strong>
+                </div>
+              </li>
+              <li>
+                <i class="ph-fill ph-check-circle"></i>
+                <div>
+                  <strong>Pengelolaan sanitasi dan lingkungan sehat</strong>
+                </div>
+              </li>
+              <li>
+                <i class="ph-fill ph-check-circle"></i>
+                <div>
+                  <strong>Sosialisasi perencanaan sehat dan keluarga berkualitas</strong>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- Kegiatan Terbaru Terkait Program -->
+    <!-- Same class structure as landing page so main.js populates it -->
+    <section class="kegiatan" style="border-top: 1px solid rgba(0,0,0,0.05);">
+      <div class="container">
+        <div class="kegiatan-header">
+          <div>
+            <h2 class="section-title">Kegiatan Program Kerja Terbaru</h2>
+            <p class="text-secondary mt-2">Daftar kegiatan terkini yang dilaksanakan oleh Pokja I - IV.</p>
+          </div>
+          <a href="kegiatan.html" class="btn btn-outline">Lihat Semua Kegiatan</a>
+        </div>
+
+        <!-- The grid will be populated by main.js from assets/data/kegiatan.json -->
+        <div class="kegiatan-grid">
+          <!-- Skeleton Loading -->
+          <div style="text-align: center; grid-column: 1 / -1; padding: 2rem;">
+            <i class="ph ph-spinner ph-spin" style="font-size: 2rem; color: var(--pkk-emerald);"></i>
+            <p class="mt-2">Memuat data kegiatan...</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer id="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div class="logo-group mb-4">
+            <div>
+              <img src="assets/images/logo_pkk.png" alt="" style="width: 48px; height: 48px;">
+            </div>
+            <div class="logo-text" style="color: white;">
+              PKK Selili
+            </div>
+          </div>
+          <p class="footer-text">
+            Pemberdayaan dan Kesejahteraan Keluarga (PKK) Kelurahan Selili, wujud nyata partisipasi masyarakat dalam
+            pembangunan.
+          </p>
+          <div class="social-links">
+            <a href="https://www.facebook.com/profile.php?id=100079710843293" aria-label="Facebook"><i
+                class="ph-fill ph-facebook-logo"></i></a>
+            <a href="https://www.instagram.com/tppkkkel.selili/?hl=en" aria-label="Instagram"><i
+                class="ph-fill ph-instagram-logo"></i></a>
+            <a href="#" aria-label="YouTube"><i class="ph-fill ph-youtube-logo"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Tautan Cepat</h4>
+          <ul class="footer-links">
+            <li><a href="index.html"><i class="ph ph-caret-right"></i> Profil PKK</a></li>
+            <li><a href="profil.html"><i class="ph ph-caret-right"></i> Visi & Misi</a></li>
+            <li><a href="profil.html"><i class="ph ph-caret-right"></i> Struktur Organisasi</a></li>
+            <li><a href="program-kerja.html"><i class="ph ph-caret-right"></i> 10 Program Pokok</a></li>
+            <li><a href="kegiatan.html"><i class="ph ph-caret-right"></i> Berita & Kegiatan</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Kontak Kami</h4>
+          <ul class="footer-links contact-info">
+            <li>
+              <i class="ph-fill ph-map-pin"></i>
+              <span>Kantor Kelurahan Selili, Samarinda<br>Kalimantan Timur</span>
+            </li>
+            <li>
+              <i class="ph-fill ph-envelope"></i>
+              <a href="mailto:pkkselili@gmail.com">pkkselili@gmail.com</a>
+            </li>
+            <li>
+              <i class="ph-fill ph-whatsapp-logo"></i>
+              <a href="https://wa.me/6281522783962">+62815-2278-3962</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 PKK Kelurahan Selili. Dibuat oleh Mahasiswa KKN 52 UNMUL.</p>
+        <a href="portofolio.html" style="color: #6b7280; font-size: 0.9rem;">Dyah Ayu Nurshella Ramhan</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/supabase-config.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+
+</html>
